@@ -1,0 +1,9 @@
+FastAPI
+SQLAlchemy
+uvicorn
+pandas
+numpy
+scikit-learn
+python-multipart
+python-dotenv
+loguru
